@@ -2,7 +2,7 @@
 
 Ce projet porte sur l’amélioration d’un système de recherche d’images basée sur le contenu (CBIR) en ajoutant une étape de classification automatique.
 
-Le principe est de prédire la classe d’une image avant de lancer la recherche, afin de limiter la comparaison aux images les plus pertinentes.
+LSon objectif est de prédire la classe d’une image avant de lancer la recherche, afin de limiter la comparaison aux images les plus pertinentes.
 
 ---
 
@@ -12,7 +12,6 @@ Le principe est de prédire la classe d’une image avant de lancer la recherche
 Les images sont transformées en vecteurs numériques à l’aide de :
 - GLCM
 - Haralick
-- BitDesc
 - combinaison des descripteurs
 
 ---
@@ -56,8 +55,3 @@ Une application Streamlit permet de :
 - Les performances varient selon le modèle utilisé
 - Le filtrage par classe améliore la pertinence des résultats
 
----
-
-## Auteur
-
-Nadège

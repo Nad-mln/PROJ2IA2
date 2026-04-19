@@ -17,6 +17,9 @@ features/
 # Fichiers temporaires
 *.log
 
+# OS
+.DS_Store
+Thumbs.db
 
 # VS Code
 .vscode/
