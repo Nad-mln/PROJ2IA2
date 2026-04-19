@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.venv/
+venv/
+
+# Données (images + features)
+dataset/
+features/
+*.npy
+
+# Modèles IA
+*.pkl
+
+# Fichiers temporaires
+*.log
+
+
+# VS Code
+.vscode/
